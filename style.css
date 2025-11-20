@@ -60,3 +60,31 @@ button{
     color: #6bb383;
 }
    
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+        height: auto;
+    }
+
+    .calculator {
+        padding: 15px;
+        width: 100%;
+        border-radius: 12px;
+    }
+
+    input {
+        width: 100%;
+        font-size: 30px;
+        padding: 20px;
+        margin: 10px 0;
+    }
+
+    button {
+        width: 55px;
+        height: 55px;
+        font-size: 18px;
+        margin: 8px;
+    }
+}
+
